@@ -1,8 +1,8 @@
-A lightweight and flexible web development framework.
+> A lightweight and flexible web development framework.
 
 ## Getting Started
 
-* [README](https://github.com/yinfxs/ibird/blob/master/README.md)
+* [Getting Started with ibird](https://github.com/yinfxs/ibird/blob/master/README.md)
 
 ## Core
 
