@@ -4,7 +4,7 @@
 
 * [Getting Started with ibird](https://github.com/yinfxs/ibird/blob/master/README.md)
 
-## Addon list
+## Addons
 
 * [ibird-logger](https://github.com/yinfxs/ibird-logger) - Logger addon for ibird.
 * [ibird-i18n](https://github.com/yinfxs/ibird-i18n) - i18n addon for ibird.
