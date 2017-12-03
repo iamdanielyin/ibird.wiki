@@ -4,10 +4,6 @@
 
 * [Getting Started with ibird](https://github.com/yinfxs/ibird/blob/master/README.md)
 
-## Core
-
-* [ibird](https://github.com/yinfxs/ibird) - A lightweight and flexible web development framework.
-
 ## Addon list
 
 * [ibird-logger](https://github.com/yinfxs/ibird-logger) - Logger addon for ibird.
@@ -20,7 +16,7 @@
 
 * [ibird-cli](https://github.com/yinfxs/ibird-cli) - The ibird command line tool.
 
-## Other modules
+## Others
 
 * [ibird-boilerplate](https://github.com/yinfxs/ibird-boilerplate) - A boilerplate for ibird.
 * [ibird-utils](https://github.com/yinfxs/ibird-utils) - Utility module for ibird.
