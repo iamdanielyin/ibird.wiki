@@ -1,4 +1,8 @@
-Welcome to the ibird wiki!
+A lightweight and flexible web development framework.
+
+## Core
+
+* [ibird](https://github.com/yinfxs/ibird) - A lightweight and flexible web development framework.
 
 ## Addon list
 
@@ -10,6 +14,13 @@ Welcome to the ibird wiki!
 
 ## Tools
 
-* [ibird-logger](https://github.com/yinfxs/ibird-logger) - Logger addon for ibird.
+* [ibird-cli](https://github.com/yinfxs/ibird-cli) - The ibird command line tool.
 
 ## Other modules
+
+* [ibird-boilerplate](https://github.com/yinfxs/ibird-boilerplate) - A boilerplate for ibird.
+* [ibird-utils](https://github.com/yinfxs/ibird-utils) - Utility module for ibird.
+* [ibird-mongoose-adapter](https://github.com/yinfxs/ibird-mongoose-adapter) - Mongoose adapter for metadata manipulation.
+* [koa-json-rest](https://github.com/yinfxs/koa-json-rest) - Koa RESTful API middleware.
+* [mongoose-schema-2-json-schema](https://github.com/yinfxs/mongoose-schema-2-json-schema) - Mongoose schema to JSON schema.
+* [ibird-utils](https://github.com/yinfxs/ibird-utils) - Utility module for ibird.
