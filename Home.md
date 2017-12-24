@@ -11,6 +11,9 @@
 * [ibird-mongoose](https://github.com/yinfxs/ibird-mongoose) - Mongoose addon for ibird.
 * [ibird-open](https://github.com/yinfxs/ibird-open) - Open browser addon for ibird.
 * [ibird-accounts](https://github.com/yinfxs/ibird-accounts) - A user account addon for ibird.
+* [ibird-redis](https://github.com/yinfxs/ibird-redis) - Redis addon for ibird.
+* [ibird-task](https://github.com/yinfxs/ibird-task) - A task addon for ibird.
+* [ibird-impexp](https://github.com/yinfxs/ibird-impexp) - An import and export addon.
 
 ## Tools
 
