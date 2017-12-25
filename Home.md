@@ -14,6 +14,7 @@
 * [ibird-redis](https://github.com/yinfxs/ibird-redis) - Redis addon for ibird.
 * [ibird-task](https://github.com/yinfxs/ibird-task) - A task addon for ibird.
 * [ibird-impexp](https://github.com/yinfxs/ibird-impexp) - An import and export addon.
+* [ibird-forward](https://github.com/yinfxs/ibird-forward) - An API forwarding addon for ibird.
 
 ## Tools
 
