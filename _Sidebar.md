@@ -1,2 +1,3 @@
 # Getting Started
-* 插件开发指南
+
+* [Addon Development Guide](https://github.com/yinfxs/ibird/wiki/Addon-Development-Guide)
