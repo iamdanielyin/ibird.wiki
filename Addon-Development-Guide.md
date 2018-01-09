@@ -22,10 +22,11 @@ const loggerAddon = require('ibird-logger');
 const app = require('ibird').newApp();
 app.import(loggerAddon, { dir: __dirname + '/logs' })
 ```
+
 上述例子中，`dir`参数所在的对象即为传递个插件`onLoad`函数的第二个参数。该对象拥有几个默认参数：
-* autoMountRoutes - 是否自动挂载插件路由，布尔类型，默认为`true`
-* autoUseMiddleware - 是否自动挂载插件中间件，布尔类型，默认为`true`
-* apiAlias - 插件的`api`别名设置，对象结构。因为所有插件导出的`api`都会被挂载到应用实例上，那么当引用插件变多时，其实不同插件中是有可能会出现同名`api`声明的情况，那么这时候，后加载的插件会覆盖掉先加载插件的同名`api`，这时候通过指定`api`别名即可改变插件原有的`api`声明，进一步避免同名`api`被覆盖的情况。
+* `autoMountRoutes` - 是否自动挂载插件路由，布尔类型，默认为`true`
+* `autoUseMiddleware` - 是否自动挂载插件中间件，布尔类型，默认为`true`
+* `apiAlias` - 插件的`api`别名设置，对象结构。因为所有插件导出的`api`都会被挂载到应用实例上，那么当引用插件变多时，其实不同插件中是有可能会出现同名`api`声明的情况，那么这时候，后加载的插件会覆盖掉先加载插件的同名`api`，这时候通过指定`api`别名即可改变插件原有的`api`声明，进一步避免同名`api`被覆盖的情况。
 
 别名设置如下所示：
 ```javascript
