@@ -1,64 +1,64 @@
 > 以下是由框架内核发布的事件列表。
 
-### `ibird:app:config:pre`
-* 事件描述：应用配置加载前事件
-* 参数列表：
-    * `app` - 应用实例
-    * `opts` - 应用配置
+*  `ibird:app:config:pre`
+    * 事件描述：应用配置加载前事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `opts` - 应用配置
 
-### `ibird:app:config:post`
-* 事件描述：应用配置加载后事件
-* 参数列表：
-    * `app` - 应用实例
+* `ibird:app:config:post`
+    * 事件描述：应用配置加载后事件
+    * 参数列表：
+        * `app` - 应用实例
 
-### `ibird:app:use`
-* 事件描述：中间件挂载事件
-* 参数列表：
-    * `app` - 应用实例
-    * `fn` - 中间件
+*  `ibird:app:use`
+    * 事件描述：中间件挂载事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `fn` - 中间件
 
-### `ibird:app:useDir`
-* 事件描述：中间件目录挂载事件
-* 参数列表：
-    * `app` - 应用实例
-    * `dir` - 中间件目录
+*  `ibird:app:useDir`
+    * 事件描述：中间件目录挂载事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `dir` - 中间件目录
 
-### `ibird:app:mount`
-* 事件描述：路由组函数挂载事件
-* 参数列表：
-    * `app` - 应用实例
-    * `fn` - 路由组函数
+*  `ibird:app:mount`
+    * 事件描述：路由组函数挂载事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `fn` - 路由组函数
 
-### `ibird:app:mountDir`
-* 事件描述：路由组函数目录挂载事件
-* 参数列表：
-    * `app` - 应用实例
-    * `dir` - 路由组函数目录
+* `ibird:app:mountDir`
+    * 事件描述：路由组函数目录挂载事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `dir` - 路由组函数目录
 
-### `ibird:app:import:pre`
-* 事件描述：插件引用前事件
-* 参数列表：
-    * `app` - 应用实例
-    * `addon` - 插件实例
+* `ibird:app:import:pre`
+    * 事件描述：插件引用前事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `addon` - 插件实例
+        * `options` - 引用选项
+
+* `ibird:app:import:post`
+    * 事件描述：插件引用后事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `addon` - 插件实例
     * `options` - 引用选项
 
-### `ibird:app:import:post`
-* 事件描述：插件引用后事件
-* 参数列表：
-    * `app` - 应用实例
-    * `addon` - 插件实例
-    * `options` - 引用选项
+* `ibird:app:play:pre`
+    * 事件描述：应用启动前事件
+    * 参数列表：
+        * `app` - 应用实例
+        * `port` - 启动时传递的端口
+        * `callback` - 启动时传递的回调函数
 
-### `ibird:app:play:pre`
-* 事件描述：应用启动前事件
-* 参数列表：
-    * `app` - 应用实例
-    * `port` - 启动时传递的端口
-    * `callback` - 启动时传递的回调函数
-
-### `ibird:app:listen`
-* 事件描述：应用监听事件，当应用端口不为空时才触发
-* 参数列表：
-    * `app` - 应用实例
-    * `port` - 启动时传递的端口
-    * `callback` - 启动时传递的回调函数
+* `ibird:app:listen`
+    * 事件描述：应用监听事件，当应用端口不为空时才触发
+    * 参数列表：
+        * `app` - 应用实例
+        * `port` - 启动时传递的端口
+        * `callback` - 启动时传递的回调函数
