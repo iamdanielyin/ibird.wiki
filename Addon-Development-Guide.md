@@ -172,3 +172,28 @@ app.import(loggerAddon, {
 1. 会发布到`npm`的插件，插件命名空间应直接采用`npm`包名。
 1. 为独立项目的插件，插件命名空间应直接采用项目名。
 1. 应用内部使用的插件，需保证所有引用插件的命名空间不重复。
+
+## 命令行工具
+
+只生成单文件：
+```shell
+$ ibird addon
+? your namespace:  myaddon
+? a short description:  template addon for ibird.
+? your name:  yinfxs
+? code repository:  https://github.com/yinfxs/myaddon
+? is it a package? :  false
+$ Success to create file: /Users/yinfxs/share/myaddon.js
+```
+
+同时生成`package.json`：
+```shell
+$ ibird addon
+? your namespace:  myaddon
+? a short description:  template addon for ibird.
+? your name:  yinfxs
+? code repository:  https://github.com/yinfxs/myaddon
+? is it a package? :  true
+$ Success to create file: /Users/yinfxs/share/myaddon.js
+$ Success to create file: /Users/yinfxs/share/package.json
+```
