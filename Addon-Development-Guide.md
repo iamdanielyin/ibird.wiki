@@ -183,7 +183,7 @@ $ ibird addon
 ? your name:  yinfxs
 ? code repository:  https://github.com/yinfxs/myaddon
 ? is it a package? :  false
-$ Success to create file: /Users/yinfxs/share/myaddon.js
+Success to create file: /Users/yinfxs/share/myaddon.js
 ```
 
 同时生成`package.json`：
@@ -194,6 +194,6 @@ $ ibird addon
 ? your name:  yinfxs
 ? code repository:  https://github.com/yinfxs/myaddon
 ? is it a package? :  true
-$ Success to create file: /Users/yinfxs/share/myaddon.js
-$ Success to create file: /Users/yinfxs/share/package.json
+Success to create file: /Users/yinfxs/share/myaddon.js
+Success to create file: /Users/yinfxs/share/package.json
 ```
