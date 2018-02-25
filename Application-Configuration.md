@@ -1,0 +1,50 @@
+## 如何新建应用？
+
+新建应用有两种方式：
+
+```js
+// 应用配置
+const config = { port: 9999 };
+
+// 1.快速新建应用
+const app  = require('ibird').newApp(config);
+
+// 2.使用`new`关键字
+const App  = require('ibird').App;
+const app = new App(config);
+
+// 两种方式无任何区别，仅看个人习惯
+```
+
+## 框架内置了哪些常用选项？
+
+在新建应用时，框架内置了一些常用选项，可供开发者调用：
+
+* `name` - 应用名称标记，非必填参数，字符串类型，默认为`ibird`，主要在调用`ibird.ctx(name)`时使用（`name`的默认值也为`ibird`）。
+* `port` - 应用监听端口，非必填参数，数值类型，默认为`3000`。
+* `uploadDir` - 上传文件保存的目录，非必填参数，字符串类型，该参数也是是否解析请求中的文件数据的标记。
+* `statics` - 静态目录资源，非必填参数，对象结构，`key`为路由地址，`value`为资源本地目录。
+* `prefix` - 路由接口全局前缀，非必填参数，字符串类型。
+* `middlewareDir` - 中间件目录，非必填参数，字符串类型，系统运行时，该目录下所有的中间件都会被自动挂载（包括子目录）。
+* `routesDir` - 路由目录，功能同上。
+* `cross` - 是否支持跨域访问，非必填参数，布尔或对象类型，当值为对象时，原样传递给[`kcors`](https://www.npmjs.com/package/kcors)
+
+开发者也可以定义自己的选项。
+
+## 如何在任意处获取应用实例？
+
+在代码的任意处，通过框架提供的上下文函数`ibird.context()`（或别名`ibird.ctx()`）即可获取应用实例：
+
+```js
+const ibird = require('ibird');
+const app = ibird.ctx();
+```
+
+如果你创建了多个应用，则通过指定`name`的方式获取不同的应用实例：
+
+```js
+const app1 = ibird.ctx('app1');
+const app2 = ibird.ctx('app2');
+```
+
+> 👉需要注意的是，如果你在创建应用时指定了name，那么在获取应用实例时一定也要指定相同的name
