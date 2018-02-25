@@ -47,4 +47,4 @@ const app1 = ibird.ctx('app1');
 const app2 = ibird.ctx('app2');
 ```
 
-> 👉需要注意的是，如果你在创建应用时指定了name，那么在获取应用实例时一定也要指定相同的name
+👉 !!! 需要注意的是，如果你在创建应用时指定了`name`，那么在获取应用实例时一定也要指定相同的`name`（`name`的默认值皆为`ibird`）。
