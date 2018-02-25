@@ -31,7 +31,7 @@ const app = new App(config);
 * `cross` - 是否支持跨域访问，非必填参数，布尔或对象类型，当值为对象时，原样传递给[`kcors`](https://www.npmjs.com/package/kcors)
 * `bodyOpts` - 请求体解析配置，非必填参数，对象类型，参数值原样传递给[`koa-body`](https://www.npmjs.com/package/koa-body)
 
-开发者也可以定义自己的选项。
+> 开发者完全可以扩展定义自己的选项。
 
 ## 如何在任意处获取应用实例？
 
@@ -86,6 +86,7 @@ const app2 = ibird.ctx('app2');
 
 系统启动函数，可在运行时传递端口和回调函数，该端口会覆盖配置中的`port`；当不需要监听端口时指定`app.play(null)`；当不需要覆盖端口时，只需要挂载默认回调函数时，指定`app.play(callback)`。
 
+> 以上仅为框架默认开放的`API`，根据`ibird`的设计理念，插件是可以自由扩展`API`的，详细描述请参考[插件开发指南](https://github.com/yinfxs/ibird/wiki/Addon-Development-Guide)。
 
 ## 框架开放了哪些事件？
 
