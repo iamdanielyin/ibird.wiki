@@ -28,6 +28,7 @@ const app = new App(config);
 * `middlewareDir` - 中间件目录，非必填参数，字符串类型，系统运行时，该目录下所有的中间件都会被自动挂载（包括子目录）。
 * `routesDir` - 路由目录，功能同上。
 * `cross` - 是否支持跨域访问，非必填参数，布尔或对象类型，当值为对象时，原样传递给[`kcors`](https://www.npmjs.com/package/kcors)
+* `bodyOpts` - 请求体解析配置，非必填参数，对象类型，参数值原样传递给[`koa-body`](https://www.npmjs.com/package/koa-body)
 
 开发者也可以定义自己的选项。
 
