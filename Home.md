@@ -3,6 +3,7 @@
 ## Getting Started
 
 * [Getting Started with ibird](https://github.com/yinfxs/ibird/blob/master/README.md)
+* [Application Configuration](https://github.com/yinfxs/ibird/wiki/Application-Configuration)
 
 ## Addons
 
