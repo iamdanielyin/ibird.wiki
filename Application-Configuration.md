@@ -49,3 +49,26 @@ const app2 = ibird.ctx('app2');
 ```
 
 👉 !!! 需要注意的是，如果你在创建应用时指定了`name`，那么在获取应用实例时一定也要指定相同的`name`（两处`name`的默认值皆为`ibird`）。
+
+## 框架开放了哪些API？
+xxx
+
+## 框架开放了哪些事件？
+
+框架在运行的过程中，会将不同的应用状态通过事件的方式发布出来，开发者可通过订阅这些事件来做不同的个性化处理，事件订阅方式为：
+```js
+app.on('xxx', fn)
+```
+事件列表如下：
+
+* `ibird:app:config:pre` - 配置加载前事件，监听函数参数列表：`app`应用实例，`opts`应用配置
+* `ibird:app:config:post` - 配置加载后事件，参数列表：`app`应用实例
+* `ibird:app:use` - 中间件挂载事件，参数列表：`app`应用实例，`fn`中间件函数
+* `ibird:app:useDir` - 中间件目录挂载事件，参数列表：`app`应用实例，`dir`中间件目录
+* `ibird:app:mount` - 路由挂载事件，参数列表：`app`应用实例，`rt`路由函数或对象
+* `ibird:app:mountDir` - 路由目录挂载事件，参数列表：`app`应用实例，`dir`路由目录
+* `ibird:app:import:pre` - 插件引用前事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
+* `ibird:app:import:post` - 插件引用后事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
+* `ibird:app:play:pre` - 应用启动前事件，参数列表：`app`应用实例，`port`启动时传递的端口（如果有），`callback`启动时传递的回调函数（如果有）
+
+👉 !!! 如果你的订阅不起效，一般都是这两个原因：事件名不正确；事件订阅没有在事件触发之前。
