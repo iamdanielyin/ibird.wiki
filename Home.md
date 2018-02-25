@@ -17,12 +17,9 @@
 * [ibird-impexp](https://github.com/yinfxs/ibird-impexp) - An import and export addon.
 * [ibird-forward](https://github.com/yinfxs/ibird-forward) - An API forwarding addon for ibird.
 
-## Tools
-
-* [ibird-cli](https://github.com/yinfxs/ibird-cli) - The ibird command line tool.
-
 ## Others
 
+* [ibird-cli](https://github.com/yinfxs/ibird-cli) - The ibird command line tool.
 * [ibird-boilerplate](https://github.com/yinfxs/ibird-boilerplate) - A boilerplate for ibird.
 * [ibird-utils](https://github.com/yinfxs/ibird-utils) - Utility module for ibird.
 * [ibird-mongoose-adapter](https://github.com/yinfxs/ibird-mongoose-adapter) - Mongoose adapter for metadata manipulation.
