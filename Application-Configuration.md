@@ -96,14 +96,20 @@ app.on('xxx', fn)
 ```
 事件列表如下：
 
-* `ibird:app:config:pre` - 配置加载前事件，监听函数参数列表：`app`应用实例，`opts`应用配置
-* `ibird:app:config:post` - 配置加载后事件，参数列表：`app`应用实例
-* `ibird:app:use` - 中间件挂载事件，参数列表：`app`应用实例，`fn`中间件函数
-* `ibird:app:useDir` - 中间件目录挂载事件，参数列表：`app`应用实例，`dir`中间件目录
-* `ibird:app:mount` - 路由挂载事件，参数列表：`app`应用实例，`rt`路由函数或对象
-* `ibird:app:mountDir` - 路由目录挂载事件，参数列表：`app`应用实例，`dir`路由目录
-* `ibird:app:import:pre` - 插件引用前事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
-* `ibird:app:import:post` - 插件引用后事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
-* `ibird:app:play:pre` - 应用启动前事件，参数列表：`app`应用实例，`port`启动时传递的端口（如果有），`callback`启动时传递的回调函数（如果有）
+1. `ibird:app:config:pre` - 配置加载前事件，监听函数参数列表：`app`应用实例，`opts`应用配置
+1. `ibird:app:config:post` - 配置加载后事件，参数列表：`app`应用实例
+1. `ibird:app:use` - 中间件挂载事件，参数列表：`app`应用实例，`fn`中间件函数
+1. `ibird:app:useDir` - 中间件目录挂载事件，参数列表：`app`应用实例，`dir`中间件目录
+1. `ibird:app:mount` - 路由挂载事件，参数列表：`app`应用实例，`rt`路由函数或对象
+1. `ibird:app:mountDir` - 路由目录挂载事件，参数列表：`app`应用实例，`dir`路由目录
+1. `ibird:app:import:pre` - 插件引用前事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
+1. `ibird:app:import:post` - 插件引用后事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
+1. `ibird:app:initialize:pre` - 应用初始化前事件，参数列表：`app`应用实例，`opts`应用配置
+1. `ibird:app:initialize:post` - 应用初始化后事件，参数列表：`app`应用实例，`opts`应用配置
+1. `ibird:app:statics:pre` - 静态目录挂载前事件，参数列表：`app`应用实例，`statics`静态目录配置部分
+1. `ibird:app:statics:post` - 静态目录挂载后事件，参数列表：`app`应用实例，`statics`静态目录配置部分
+1. `ibird:app:play:pre` - 应用启动前事件，参数列表：`app`应用实例，`port`启动时传递的端口（如果有），`callback`启动时传递的回调函数（如果有）
+1. `ibird:app:play:post` - 应用启动后事件，参数列表：`app`应用实例
+1. `ibird:app:listen` - 应用启动监听事件，参数列表：`app`应用实例
 
 > 👉 !!! 如果你的订阅不起效，一般都是这两个原因：事件名不正确；事件订阅没有在事件触发之前。
