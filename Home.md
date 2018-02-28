@@ -25,21 +25,21 @@ app.play();
 
 ## 特性列表
 
-* **模块化设计** - 核心精巧，以插件方式扩展应用功能
-* **多应用模式** - 支持新建多个应用，并通过上下文函数获取不同的应用实例
-* **自定义配置** - 支持对应用自定义配置
-* **路由目录挂载** - 支持对路由目录自动挂载
-* **中间件目录挂载** - 支持对中间件目录自动挂载
-* **静态目录统一声明** - 支持对静态资源目录自动挂载
-* **领域建模** - 提供领域建模插件
-* **模型API** - 默认为每个数据模型挂载增删改查的模型API
-* **API Hooks** - 每个模型API皆支持自定义hooks
-* **文件上传** - 文件上传只需配置文件存放目录
-* **跨域访问** - 跨域访问只需指定一个参数
-* **丰富的事件列表** - 应用的不同状态都有对应的事件
-* **丰富的插件列表** - 如日志插件、国际化插件、定时任务插件、账户模块等
-* **命令行工具** - 通过命令行工具，以交互式方式创建项目
-* **项目脚手架** - 开箱即用的企业级应用模板
+* **[模块化设计](https://github.com/yinfxs/ibird/blob/master/examples/addon/index.js)** - 核心精巧，以插件方式扩展应用功能
+* **[多应用模式](https://github.com/yinfxs/ibird/blob/master/examples/multi-apps/index.js)** - 支持新建多个应用，并通过上下文函数获取不同的应用实例
+* **[自定义配置](https://github.com/yinfxs/ibird/blob/master/examples/config/index.js)** - 支持对应用自定义配置
+* **[路由目录挂载](https://github.com/yinfxs/ibird/blob/master/examples/routes/index.js)** - 支持对路由目录自动挂载
+* **[中间件目录挂载](https://github.com/yinfxs/ibird/blob/master/examples/middleware/index.js)** - 支持对中间件目录自动挂载
+* **[静态目录统一声明](https://github.com/yinfxs/ibird/blob/master/examples/statics/index.js)** - 支持对静态资源目录自动挂载
+* **[领域建模](https://github.com/yinfxs/ibird-mongoose)** - 提供领域建模插件
+* **[模型API](https://github.com/yinfxs/koa-json-rest)** - 默认为每个数据模型挂载增删改查的模型API
+* **[API Hooks](https://github.com/yinfxs/koa-json-rest)** - 每个模型API皆支持自定义hooks
+* **[文件上传](https://github.com/yinfxs/ibird/blob/master/examples/multipart/index.js)** - 文件上传只需配置文件存放目录
+* **[跨域访问](https://github.com/yinfxs/ibird/wiki#应用配置)** - 跨域访问只需指定一个参数
+* **[丰富的事件列表](https://github.com/yinfxs/ibird/wiki#事件列表)** - 应用的不同状态都有对应的事件
+* **[丰富的插件列表](https://github.com/yinfxs/ibird/wiki/Addons)** - 如日志插件、国际化插件、定时任务插件、账户模块等
+* **[命令行工具](https://github.com/yinfxs/ibird-cli)** - 通过命令行工具，以交互式方式创建项目
+* **[项目脚手架](https://github.com/yinfxs/ibird-boilerplate)** - 开箱即用的企业级应用模板
 
 ## 新建应用
 
