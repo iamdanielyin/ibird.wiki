@@ -83,6 +83,8 @@ app.getLocaleString(key, params, localeOrName);
 app.getLocaleString('create_error', { model: '用户' }, 'zh_CN')
 app.getLocaleString('remove_error', null, 'zh_CN')
 
+// 国际化API（getLocaleString）还提供了更为简单的别名函数：app.L = app.locale = app.getLocaleString
+
 
 // 日志API：
 app[.level](msg); // level可选值为：info、error、warn、verbose、debug、silly
