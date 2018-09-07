@@ -149,10 +149,10 @@ app.on('xxx', fn)
 1. `ibird:app:mountDir` - 路由目录挂载事件，参数列表：`app`应用实例，`dir`路由目录
 1. `ibird:app:import:pre` - 插件引用前事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
 1. `ibird:app:import:post` - 插件引用后事件，参数列表：`app`应用实例，`addon`插件对象，`opts`插件配置
-1. `ibird:app:initialize:pre` - 应用初始化前事件，参数列表：`app`应用实例，`opts`应用配置
-1. `ibird:app:initialize:post` - 应用初始化后事件，参数列表：`app`应用实例，`opts`应用配置
-1. `ibird:app:statics:pre` - 静态目录挂载前事件，参数列表：`app`应用实例，`statics`静态目录配置部分
-1. `ibird:app:statics:post` - 静态目录挂载后事件，参数列表：`app`应用实例，`statics`静态目录配置部分
+1. `ibird:app:initialize:pre` - 应用初始化前事件（需在`onInit`中订阅），参数列表：`app`应用实例，`opts`应用配置
+1. `ibird:app:initialize:post` - 应用初始化后事件（需在`onInit`中订阅），参数列表：`app`应用实例，`opts`应用配置
+1. `ibird:app:statics:pre` - 静态目录挂载前事件（需在`onInit`中订阅），参数列表：`app`应用实例，`statics`静态目录配置部分
+1. `ibird:app:statics:post` - 静态目录挂载后事件（需在`onInit`中订阅），参数列表：`app`应用实例，`statics`静态目录配置部分
 1. `ibird:app:play:pre` - 应用启动前事件，参数列表：`app`应用实例，`port`启动时传递的端口（如果有），`callback`启动时传递的回调函数（如果有）
 1. `ibird:app:play:post` - 应用启动后事件，参数列表：`app`应用实例
 1. `ibird:app:listen` - 应用启动监听事件，参数列表：`app`应用实例
