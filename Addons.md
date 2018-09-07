@@ -8,4 +8,4 @@
 - [ibird-redis](https://github.com/yinfxs/ibird-redis) - Redis插件
 - [ibird-task](https://github.com/yinfxs/ibird-task) - 定时任务插件
 - [ibird-impexp](https://github.com/yinfxs/ibird-impexp) - 导入/导出插件
-- [ibird-forward](https://github.com/yinfxs/ibird-forward) - API请求转发插件
+- [ibird-proxy](https://github.com/yinfxs/ibird-proxy) - API转发插件
